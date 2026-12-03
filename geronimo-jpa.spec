@@ -4,7 +4,7 @@
 
 Name:           geronimo-jpa
 Version:        1.1.1
-Release:        13.0%{?dist}
+Release:        13.1%{?dist}
 Summary:        Java persistence API implementation
 
 License:        ASL 2.0
